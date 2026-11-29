@@ -1,0 +1,177 @@
+{
+  "title": "Registro presenze del laboratorio",
+  "description": "Consultazione e aggiornamento delle presenze, degli orari e delle attività svolte nel laboratorio didattico.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "presenze",
+      "title": "Registro presenze",
+      "description": "Elenco delle partecipazioni alle attività del laboratorio.",
+      "metrics": [
+        {
+          "label": "Presenze registrate",
+          "value": "8"
+        },
+        {
+          "label": "Attività in corso",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Partecipante",
+        "Data",
+        "Entrata",
+        "Uscita",
+        "Attività",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Nubi",
+          "12/05/2026",
+          "09:00",
+          "10:30",
+          "Esperimenti di luce",
+          "Completata"
+        ],
+        [
+          "Vela",
+          "12/05/2026",
+          "09:15",
+          "10:45",
+          "Modellazione con argilla",
+          "Completata"
+        ],
+        [
+          "Lumo",
+          "12/05/2026",
+          "10:00",
+          "11:30",
+          "Osservazione delle foglie",
+          "Completata"
+        ],
+        [
+          "Rima",
+          "13/05/2026",
+          "09:00",
+          "10:30",
+          "Costruzione di un ponte",
+          "Completata"
+        ],
+        [
+          "Sivo",
+          "13/05/2026",
+          "09:20",
+          "10:50",
+          "Esperimenti di luce",
+          "Completata"
+        ],
+        [
+          "Pavo",
+          "13/05/2026",
+          "10:15",
+          "11:45",
+          "Stampa con forme",
+          "Completata"
+        ],
+        [
+          "Timo",
+          "14/05/2026",
+          "09:00",
+          "10:30",
+          "Osservazione delle foglie",
+          "In corso"
+        ],
+        [
+          "Eru",
+          "14/05/2026",
+          "10:00",
+          "11:30",
+          "Modellazione con argilla",
+          "In corso"
+        ]
+      ],
+      "form": [
+        "Partecipante",
+        "Data",
+        "Entrata",
+        "Uscita",
+        "Attività",
+        "Stato"
+      ]
+    },
+    {
+      "id": "attivita",
+      "title": "Attività svolte",
+      "description": "Riepilogo delle attività didattiche e delle partecipazioni registrate.",
+      "metrics": [
+        {
+          "label": "Attività diverse",
+          "value": "4"
+        },
+        {
+          "label": "Sessioni completate",
+          "value": "6"
+        }
+      ],
+      "columns": [
+        "Attività",
+        "Data",
+        "Partecipanti",
+        "Durata",
+        "Esito"
+      ],
+      "rows": [
+        [
+          "Esperimenti di luce",
+          "12/05/2026",
+          "Nubi, Sivo",
+          "90 min",
+          "Completata"
+        ],
+        [
+          "Modellazione con argilla",
+          "12/05/2026",
+          "Vela",
+          "90 min",
+          "Completata"
+        ],
+        [
+          "Osservazione delle foglie",
+          "12/05/2026",
+          "Lumo",
+          "90 min",
+          "Completata"
+        ],
+        [
+          "Costruzione di un ponte",
+          "13/05/2026",
+          "Rima",
+          "90 min",
+          "Completata"
+        ],
+        [
+          "Stampa con forme",
+          "13/05/2026",
+          "Pavo",
+          "90 min",
+          "Completata"
+        ],
+        [
+          "Modellazione con argilla",
+          "14/05/2026",
+          "Eru",
+          "90 min",
+          "In corso"
+        ]
+      ],
+      "form": [
+        "Attività",
+        "Data",
+        "Partecipanti",
+        "Durata",
+        "Esito"
+      ]
+    }
+  ]
+}
